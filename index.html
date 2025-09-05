@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pooja Sachdeva — Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">Pooja Sachdeva</div>
+      <nav class="nav">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <h1>Hi, I'm Pooja Sachdeva</h1>
+      <p class="sub">Web Developer | App Developer | Machine Learning Enthusiast</p>
+      <a class="btn-dark" href="resume.pdf" target="_blank" rel="noopener">Download Resume</a>
+    </div>
+  </section>
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About Me</h2>
+      <div class="about-card">
+        <p>
+          I'm a passionate full-stack developer specializing in building responsive web apps,
+          mobile applications, and machine learning projects. I enjoy crafting sleek, user-friendly interfaces
+          with modern technologies.
+        </p>
+        <h3>Skills</h3>
+        <ul class="skills">
+          <li>JavaScript (ES6+)</li>
+          <li>React.js</li>
+          <li>React Native</li>
+          <li>Node.js</li>
+          <li>Python</li>
+          <li>Machine Learning</li>
+          <li>CSS3 & HTML5</li>
+          <li>MongoDB / MySQL</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Tempestia (E-commerce Website)</h3>
+          <p>Modern, responsive e-commerce platform with authentication, product search, and admin dashboard.</p>
+          <p><strong>Tech:</strong> React, CSS, JavaScript, Express, MongoDB</p>
+          <a class="btn-primary" href="#">View Project</a>
+        </div>
+        <div class="project-card">
+          <h3>FortifyNow (Disaster Alert Mobile App)</h3>
+          <p>Cross-platform mobile app delivering real-time disaster alerts using verified sources.</p>
+          <p><strong>Tech:</strong> React Native, Expo, Express, MongoDB</p>
+          <a class="btn-primary" href="#">View Project</a>
+        </div>
+        <div class="project-card">
+          <h3>Instagram Fake/Spam Detection</h3>
+          <p>ML-based classification of engagement using RandomForest & Logistic Regression.</p>
+          <p><strong>Tech:</strong> Python, scikit-learn</p>
+          <a class="btn-primary" href="#">View Project</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+  <div class="container">
+    <h2>Contact Me</h2>
+    <div class="contact-card">
+      <form id="contactForm" class="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Your Name" required>
+        
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="your.email@example.com" required>
+        
+        <label for="message">Message</label>
+        <textarea id="message" rows="3" placeholder="Write your message here" required></textarea>
+        
+        <button type="submit" class="btn-gradient">Send Message</button>
+        <p id="form-status" class="form-status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© 2025 Pooja Sachdeva. All rights reserved.</small>
+      <div class="socials">
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
